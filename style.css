@@ -1,0 +1,29 @@
+body {
+    background: linear-gradient(67.7deg, rgba(255, 153, 255, 1) 0%, rgba(255, 132, 0, 1) 50%, rgba(0, 255, 34, 1) 100%);
+}
+button{
+    background-color: white;
+    border:1px solid grey;
+}
+#stop{
+    margin-left: 10rem;
+    margin-top: 10rem;
+    width:12rem;
+    height:7rem;
+    font-size: 200%;
+    position: absolute;
+}
+#vid{
+    width:115rem;
+    height:25rem;
+}
+#giveup{
+    width:0rem;
+    height:0rem;
+    font-size: 0rem;
+}
+#pausespace{
+    width:115rem;
+    height:30rem;
+    border:1px solid black;
+}
